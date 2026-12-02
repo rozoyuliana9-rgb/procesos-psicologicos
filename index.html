@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Recurso educativo digital interactivo de la UNAD sobre la integración de los procesos psicológicos (memoria, motivación y pensamiento) en la vida diaria.">
+  <title>Integración de los Procesos Psicológicos | UNAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Enlace de accesibilidad -->
+  <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ==================================================
+       MENÚ DE NAVEGACIÓN SUPERIOR FIJO
+  ================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" id="brand-home" aria-label="Volver al inicio - Procesos Psicológicos UNAD">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#brandGrad)"/>
+            <path d="M18 9C13.5 9 10.5 12 10.5 16C10.5 18.2 11.4 20.1 12.9 21.4C13.6 22 14 22.9 14 23.8V25C14 25.6 14.4 26 15 26H21C21.6 26 22 25.6 22 25V23.8C22 22.9 22.4 22 23.1 21.4C24.6 20.1 25.5 18.2 25.5 16C25.5 12 22.5 9 18 9Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 9V21M14.5 14.5C15.8 14.5 16.8 15.2 18 15.2M21.5 14.5C20.2 14.5 19.2 15.2 18 15.2M15 18.5C16.2 18.5 17 17.8 18 17.8M21 18.5C19.8 18.5 19 17.8 18 17.8" stroke="#93C5FD" stroke-width="1.6" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2563EB"/>
+                <stop offset="1" stop-color="#7C3AED"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Procesos Psicológicos</span>
+          <span class="brand-sub">UNAD · Recurso Digital</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active" data-section="inicio">Inicio</a></li>
+          <li><a href="#procesos" class="nav-link" data-section="procesos">Procesos psicológicos</a></li>
+          <li><a href="#integracion" class="nav-link" data-section="integracion">Integración</a></li>
+          <li><a href="#caso-practico" class="nav-link" data-section="caso-practico">Caso práctico</a></li>
+          <li><a href="#actividad" class="nav-link" data-section="actividad">Actividad interactiva</a></li>
+          <li><a href="#reflexion" class="nav-link" data-section="reflexion">Reflexión</a></li>
+          <li><a href="#video" class="nav-link" data-section="video">Video</a></li>
+          <li><a href="#conclusiones" class="nav-link" data-section="conclusiones">Conclusiones</a></li>
+          <li><a href="#referencias" class="nav-link" data-section="referencias">Referencias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================================================
+         SECCIÓN 1: INICIO (HERO)
+    ================================================== -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="institution-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Universidad Nacional Abierta y a Distancia (UNAD) · Curso: Procesos Psicológicos</span>
+          </div>
+          <h1 class="hero-title">Integración de los procesos psicológicos en la vida diaria</h1>
+          <p class="hero-subtitle">
+            Memoria, motivación y pensamiento: cómo nuestra mente aprende, actúa y construye conocimientos.
+          </p>
+          <p class="hero-description">
+            Los procesos psicológicos permiten comprender cómo las personas reciben información, almacenan experiencias, regulan su comportamiento y desarrollan habilidades para resolver situaciones cotidianas.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="btn-explorar-procesos">
+              <span>Explorar los procesos</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 4V16M10 16L5 11M10 16L15 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button type="button" class="btn btn-secondary" id="btn-iniciar-desafio">
+              <span>Iniciar desafío</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 10H15M15 10L10.5 5.5M15 10L10.5 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="hero-pillars" aria-label="Tres ejes del curso">
+            <div class="pillar-chip">
+              <span class="pillar-dot pillar-blue"></span>
+              <span><strong>Memoria</strong> · Proceso básico</span>
+            </div>
+            <div class="pillar-chip">
+              <span class="pillar-dot pillar-purple"></span>
+              <span><strong>Motivación</strong> · Activador</span>
+            </div>
+            <div class="pillar-chip">
+              <span class="pillar-dot pillar-cyan"></span>
+              <span><strong>Pensamiento</strong> · Superior</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Ilustración del cerebro humano y sus conexiones cognitivas">
+          <div class="brain-card">
+            <svg class="brain-svg" viewBox="0 0 460 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="brain-illustration-title">
+              <title id="brain-illustration-title">Ilustración del cerebro humano integrando memoria, motivación y pensamiento</title>
+              <defs>
+                <radialGradient id="brainGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.35"/>
+                  <stop offset="60%" stop-color="#7C3AED" stop-opacity="0.14"/>
+                  <stop offset="100%" stop-color="#0A1128" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="cortexStroke" x1="90" y1="80" x2="370" y2="330" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#60A5FA"/>
+                  <stop offset="50%" stop-color="#A78BFA"/>
+                  <stop offset="100%" stop-color="#38BDF8"/>
+                </linearGradient>
+                <linearGradient id="cortexFill" x1="110" y1="90" x2="350" y2="310" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.55"/>
+                  <stop offset="50%" stop-color="#312E81" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#0F172A" stop-opacity="0.65"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Resplandor de fondo -->
+              <circle cx="230" cy="205" r="175" fill="url(#brainGlow)"/>
+              <circle cx="230" cy="205" r="158" stroke="#3B82F6" stroke-opacity="0.18" stroke-dasharray="5 7" stroke-width="1.5"/>
+              <circle cx="230" cy="205" r="126" stroke="#8B5CF6" stroke-opacity="0.2" stroke-width="1"/>
+
+              <!-- Silueta orgánica del cerebro humano -->
+              <g class="brain-silhouette">
+                <!-- Hemisferio izquierdo -->
+                <path d="M226 104C202 92 164 98 143 122C126 125 112 142 114 162C98 175 96 203 111 219C106 240 120 264 142 269C152 287 177 297 199 289C211 294 221 292 226 286V104Z"
+                      fill="url(#cortexFill)" stroke="url(#cortexStroke)" stroke-width="2.5" stroke-linejoin="round"/>
+                <!-- Hemisferio derecho -->
+                <path d="M234 104C258 92 296 98 317 122C334 125 348 142 346 162C362 175 364 203 349 219C354 240 340 264 318 269C308 287 283 297 261 289C249 294 239 292 234 286V104Z"
+                      fill="url(#cortexFill)" stroke="url(#cortexStroke)" stroke-width="2.5" stroke-linejoin="round"/>
+
+                <!-- Tallo cerebral -->
+                <path d="M214 290C214 312 218 332 224 344H236C242 332 246 312 246 290" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+
+                <!-- Circunvoluciones internas (hemisferio izquierdo) -->
+                <path d="M148 146C162 138 182 142 192 156C198 164 210 162 216 154" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+                <path d="M126 190C144 182 162 192 174 205C184 216 202 214 214 202" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+                <path d="M142 242C158 232 178 238 192 252C200 260 212 258 218 248" stroke="#A78BFA" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+
+                <!-- Circunvoluciones internas (hemisferio derecho) -->
+                <path d="M312 146C298 138 278 142 268 156C262 164 250 162 244 154" stroke="#A78BFA" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round"/>
+                <path d="M334 190C316 182 298 192 286 205C276 216 258 214 246 202" stroke="#C4B5FD" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+                <path d="M318 242C302 232 282 238 268 252C260 260 248 258 242 248" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round"/>
+              </g>
+
+              <!-- Red neuronal / conexiones entre procesos -->
+              <g class="neural-links" stroke-width="2" stroke-linecap="round">
+                <line x1="168" y1="170" x2="292" y2="170" stroke="#60A5FA" stroke-opacity="0.75" stroke-dasharray="4 4"/>
+                <line x1="168" y1="170" x2="230" y2="255" stroke="#A78BFA" stroke-opacity="0.75" stroke-dasharray="4 4"/>
+                <line x1="292" y1="170" x2="230" y2="255" stroke="#38BDF8" stroke-opacity="0.75" stroke-dasharray="4 4"/>
+              </g>
+
+              <!-- Nodos sinápticos -->
+              <g class="neural-nodes">
+                <circle cx="168" cy="170" r="10" fill="#2563EB" stroke="#DBEAFE" stroke-width="2.5"/>
+                <circle cx="292" cy="170" r="10" fill="#7C3AED" stroke="#EDE9FE" stroke-width="2.5"/>
+                <circle cx="230" cy="255" r="10" fill="#0284C7" stroke="#E0F2FE" stroke-width="2.5"/>
+                <circle cx="230" cy="196" r="6" fill="#FFFFFF" fill-opacity="0.9"/>
+              </g>
+
+              <!-- Etiquetas flotantes integradas -->
+              <g font-family="Inter, sans-serif" font-size="12" font-weight="600">
+                <rect x="26" y="102" width="106" height="32" rx="16" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+                <circle cx="44" cy="118" r="4.5" fill="#3B82F6"/>
+                <text x="56" y="122" fill="#F8FAFC">Memoria</text>
+
+                <rect x="328" y="102" width="110" height="32" rx="16" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.5"/>
+                <circle cx="346" cy="118" r="4.5" fill="#8B5CF6"/>
+                <text x="358" y="122" fill="#F8FAFC">Motivación</text>
+
+                <rect x="164" y="356" width="132" height="32" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+                <circle cx="182" cy="372" r="4.5" fill="#38BDF8"/>
+                <text x="194" y="376" fill="#F8FAFC">Pensamiento</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECCIÓN 2: PROCESOS PSICOLÓGICOS
+    ================================================== -->
+    <section id="procesos" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Fundamentos teóricos</span>
+          <h2 class="section-title">Procesos psicológicos clave</h2>
+          <p class="section-subtitle">
+            Explora los tres procesos fundamentales estudiados en el curso. Selecciona <strong>Ver explicación completa</strong> en cada tarjeta para profundizar en sus dimensiones y aplicación cotidiana.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid-3">
+          <!-- Tarjeta 1: Memoria -->
+          <article class="process-card reveal" data-process="memoria">
+            <div class="process-card-top">
+              <div class="process-icon process-icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <path d="M14 4C8.8 4 5 7.8 5 13C5 16.5 7 19.5 10 21V23C10 23.6 10.4 24 11 24H17C17.6 24 18 23.6 18 23V21C21 19.5 23 16.5 23 13C23 7.8 19.2 4 14 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M11 12H17M11 16H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="category-badge badge-blue">Proceso psicológico básico</span>
+            </div>
+            <h3 class="card-title">Memoria</h3>
+            <p class="card-summary">
+              Capacidad cognitiva que permite codificar, almacenar y recuperar información y experiencias para dar continuidad al aprendizaje.
+            </p>
+            <ul class="topic-list">
+              <li>Definición y función cognitiva</li>
+              <li>Codificación de la información</li>
+              <li>Almacenamiento a corto y largo plazo</li>
+              <li>Recuperación de recuerdos y saberes</li>
+              <li>Importancia en el aprendizaje y la vida cotidiana</li>
+            </ul>
+            <button type="button" class="btn btn-outline-primary btn-full open-process-modal" data-process="memoria">
+              Ver explicación completa
+            </button>
+          </article>
+
+          <!-- Tarjeta 2: Motivación -->
+          <article class="process-card reveal" data-process="motivacion">
+            <div class="process-card-top">
+              <div class="process-icon process-icon-purple" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <path d="M15.5 3L6 15H14L12.5 25L22 13H14L15.5 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="category-badge badge-purple">Proceso psicológico activador</span>
+            </div>
+            <h3 class="card-title">Motivación</h3>
+            <p class="card-summary">
+              Estado interno que inicia, orienta y sostiene el comportamiento humano hacia el logro de metas personales y académicas.
+            </p>
+            <ul class="topic-list">
+              <li>Definición del proceso activador</li>
+              <li>Dirección de la conducta</li>
+              <li>Intensidad del esfuerzo invertido</li>
+              <li>Persistencia ante obstáculos</li>
+              <li>Motivación intrínseca y extrínseca</li>
+            </ul>
+            <button type="button" class="btn btn-outline-primary btn-full open-process-modal" data-process="motivacion">
+              Ver explicación completa
+            </button>
+          </article>
+
+          <!-- Tarjeta 3: Pensamiento -->
+          <article class="process-card reveal" data-process="pensamiento">
+            <div class="process-card-top">
+              <div class="process-icon process-icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none">
+                  <circle cx="14" cy="14" r="9" stroke="currentColor" stroke-width="2"/>
+                  <path d="M14 9V14L17.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M9 5L6 3M19 5L22 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="category-badge badge-cyan">Proceso psicológico superior</span>
+            </div>
+            <h3 class="card-title">Pensamiento</h3>
+            <p class="card-summary">
+              Proceso mental superior que organiza símbolos, conceptos e ideas para razonar, analizar información y tomar decisiones fundamentadas.
+            </p>
+            <ul class="topic-list">
+              <li>Definición del pensamiento superior</li>
+              <li>Razonamiento lógico y crítico</li>
+              <li>Resolución de problemas</li>
+              <li>Análisis de información compleja</li>
+              <li>Toma de decisiones conscientes</li>
+            </ul>
+            <button type="button" class="btn btn-outline-primary btn-full open-process-modal" data-process="pensamiento">
+              Ver explicación completa
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECCIÓN 3: INTEGRACIÓN DE LOS PROCESOS
+    ================================================== -->
+    <section id="integracion" class="section section-dark">
+      <div class="container">
+        <div class="section-header section-header-dark reveal">
+          <span class="section-eyebrow">Interdependencia cognitiva</span>
+          <h2 class="section-title">Los procesos psicológicos trabajan juntos</h2>
+          <p class="section-subtitle">
+            En la vida real, la memoria, la motivación y el pensamiento no operan de forma aislada ni en una secuencia rígida: interactúan de manera continua y recíproca. Selecciona cualquier nodo del diagrama para explorar su papel.
+          </p>
+        </div>
+
+        <div class="integration-summary-grid reveal">
+          <div class="mini-info-card">
+            <h3 class="mini-info-title text-blue">Memoria</h3>
+            <p>Permite recuperar experiencias y conocimientos adquiridos.</p>
+          </div>
+          <div class="mini-info-card">
+            <h3 class="mini-info-title text-purple">Motivación</h3>
+            <p>Impulsa al individuo a actuar, mantener el esfuerzo y alcanzar objetivos.</p>
+          </div>
+          <div class="mini-info-card">
+            <h3 class="mini-info-title text-cyan">Pensamiento</h3>
+            <p>Permite analizar información, relacionar conocimientos y resolver problemas.</p>
+          </div>
+        </div>
+
+        <div class="integration-interactive reveal">
+          <!-- Diagrama interactivo de red interdependiente -->
+          <div class="diagram-panel">
+            <div class="diagram-controls" role="tablist" aria-label="Seleccionar proceso en el diagrama de integración">
+              <button type="button" class="diagram-tab active" role="tab" aria-selected="true" data-node="interdependencia">
+                Vista integral
+              </button>
+              <button type="button" class="diagram-tab" role="tab" aria-selected="false" data-node="memoria">
+                Memoria
+              </button>
+              <button type="button" class="diagram-tab" role="tab" aria-selected="false" data-node="motivacion">
+                Motivación
+              </button>
+              <button type="button" class="diagram-tab" role="tab" aria-selected="false" data-node="pensamiento">
+                Pensamiento
+              </button>
+            </div>
+
+            <svg class="integration-svg" viewBox="0 0 480 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama interactivo de interdependencia entre memoria, motivación y pensamiento">
+              <defs>
+                <marker id="arrowBidirectional" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M0 1L10 5L0 9Z" fill="#94A3B8"/>
+                </marker>
+                <marker id="arrowActive" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M0 1L10 5L0 9Z" fill="#38BDF8"/>
+                </marker>
+              </defs>
+
+              <!-- Anillo de interdependencia continua -->
+              <circle cx="240" cy="200" r="128" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+              <!-- Conexiones bidireccionales entre los 3 procesos -->
+              <line id="edge-memoria-motivacion" class="diagram-edge" x1="210" y1="108" x2="122" y2="256" stroke="#64748B" stroke-width="2.5" marker-start="url(#arrowBidirectional)" marker-end="url(#arrowBidirectional)"/>
+              <line id="edge-memoria-pensamiento" class="diagram-edge" x1="270" y1="108" x2="358" y2="256" stroke="#64748B" stroke-width="2.5" marker-start="url(#arrowBidirectional)" marker-end="url(#arrowBidirectional)"/>
+              <line id="edge-motivacion-pensamiento" class="diagram-edge" x1="158" y1="286" x2="322" y2="286" stroke="#64748B" stroke-width="2.5" marker-start="url(#arrowBidirectional)" marker-end="url(#arrowBidirectional)"/>
+
+              <!-- Conexiones hacia el centro -->
+              <line class="center-link" x1="240" y1="120" x2="240" y2="165" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <line class="center-link" x1="148" y1="262" x2="202" y2="225" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <line class="center-link" x1="332" y1="262" x2="278" y2="225" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+              <!-- Nodo Central: Actividad Humana -->
+              <g class="diagram-node active" id="node-interdependencia" data-node="interdependencia" tabindex="0" role="button" aria-label="Seleccionar vista de interdependencia">
+                <circle cx="240" cy="206" r="44" fill="#1E293B" stroke="#38BDF8" stroke-width="2.5"/>
+                <text x="240" y="202" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700" font-family="Inter, sans-serif">Actividad</text>
+                <text x="240" y="218" text-anchor="middle" fill="#93C5FD" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">Humana</text>
+              </g>
+
+              <!-- Nodo 1: Memoria (Arriba) -->
+              <g class="diagram-node" id="node-memoria" data-node="memoria" tabindex="0" role="button" aria-label="Seleccionar proceso Memoria">
+                <circle cx="240" cy="72" r="46" fill="#0F172A" stroke="#3B82F6" stroke-width="3"/>
+                <text x="240" y="70" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Inter, sans-serif">Memoria</text>
+                <text x="240" y="87" text-anchor="middle" fill="#93C5FD" font-size="10.5" font-weight="500" font-family="Inter, sans-serif">Proceso básico</text>
+              </g>
+
+              <!-- Nodo 2: Motivación (Abajo izquierda) -->
+              <g class="diagram-node" id="node-motivacion" data-node="motivacion" tabindex="0" role="button" aria-label="Seleccionar proceso Motivación">
+                <circle cx="106" cy="286" r="46" fill="#0F172A" stroke="#8B5CF6" stroke-width="3"/>
+                <text x="106" y="284" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Inter, sans-serif">Motivación</text>
+                <text x="106" y="301" text-anchor="middle" fill="#C4B5FD" font-size="10.5" font-weight="500" font-family="Inter, sans-serif">Activador</text>
+              </g>
+
+              <!-- Nodo 3: Pensamiento (Abajo derecha) -->
+              <g class="diagram-node" id="node-pensamiento" data-node="pensamiento" tabindex="0" role="button" aria-label="Seleccionar proceso Pensamiento">
+                <circle cx="374" cy="286" r="46" fill="#0F172A" stroke="#06B6D4" stroke-width="3"/>
+                <text x="374" y="284" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Inter, sans-serif">Pensamiento</text>
+                <text x="374" y="301" text-anchor="middle" fill="#67E8F9" font-size="10.5" font-weight="500" font-family="Inter, sans-serif">Superior</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Panel de explicación dinámica -->
+          <div class="integration-detail-card" id="integration-detail-panel" aria-live="polite">
+            <span class="detail-pill" id="integration-detail-badge">Sistema interdependiente</span>
+            <h3 class="detail-title" id="integration-detail-title">Interacción dinámica y recíproca</h3>
+            <p class="detail-text" id="integration-detail-text">
+              Los tres procesos forman una red en constante retroalimentación. Un recuerdo puede despertar motivación, la motivación impulsa el pensamiento profundo y el pensamiento reorganiza lo que almacenamos en la memoria.
+            </p>
+            <div class="detail-connections" id="integration-detail-connections">
+              <!-- Se llena dinámicamente desde JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECCIÓN 4: CASO PRÁCTICO
+    ================================================== -->
+    <section id="caso-practico" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Aplicación cotidiana</span>
+          <h2 class="section-title">Un estudiante universitario preparándose para un examen</h2>
+          <p class="section-subtitle">
+            Un estudiante debe prepararse para una evaluación académica. Para conseguir buenos resultados necesita recuperar conocimientos anteriores, mantener la motivación durante el estudio y utilizar el pensamiento para comprender y resolver preguntas.
+          </p>
+        </div>
+
+        <!-- Tres tarjetas de etapas -->
+        <div class="cards-grid cards-grid-3 case-cards-grid reveal">
+          <article class="case-card active-case-card" data-case-step="memoria">
+            <div class="case-step-number">01</div>
+            <span class="category-badge badge-blue">Memoria</span>
+            <h3 class="card-title">Recuperación de saberes</h3>
+            <p>El estudiante recuerda conceptos, definiciones y experiencias de aprendizaje previas que sirven como base para comprender los temas de la evaluación.</p>
+          </article>
+
+          <article class="case-card" data-case-step="motivacion">
+            <div class="case-step-number">02</div>
+            <span class="category-badge badge-purple">Motivación</span>
+            <h3 class="card-title">Impulso y constancia</h3>
+            <p>El estudiante mantiene el interés, organiza su tiempo y continúa estudiando para alcanzar su objetivo académico incluso frente al cansancio o la dificultad.</p>
+          </article>
+
+          <article class="case-card" data-case-step="pensamiento">
+            <div class="case-step-number">03</div>
+            <span class="category-badge badge-cyan">Pensamiento</span>
+            <h3 class="card-title">Análisis y resolución</h3>
+            <p>El estudiante analiza las preguntas, relaciona conceptos y desarrolla soluciones argumentadas durante la preparación y el examen.</p>
+          </article>
+        </div>
+
+        <!-- Diagrama de flujo visual interactivo -->
+        <div class="flowchart-wrapper reveal">
+          <div class="flowchart-header">
+            <h3>Diagrama de flujo: articulación en la preparación del examen</h3>
+            <p>Selecciona cada bloque del flujo para observar cómo se retroalimentan los procesos durante el estudio.</p>
+          </div>
+
+          <div class="flowchart-nodes" role="group" aria-label="Etapas del diagrama de flujo del caso práctico">
+            <button type="button" class="flow-node active" data-case-step="memoria">
+              <span class="flow-node-tag">Memoria</span>
+              <strong>Activa conocimientos previos</strong>
+              <small>Recuerda conceptos y apuntes</small>
+            </button>
+
+            <div class="flow-arrow" aria-hidden="true">⇄</div>
+
+            <button type="button" class="flow-node" data-case-step="motivacion">
+              <span class="flow-node-tag">Motivación</span>
+              <strong>Sostiene el plan de estudio</strong>
+              <small>Gestiona tiempo y persistencia</small>
+            </button>
+
+            <div class="flow-arrow" aria-hidden="true">⇄</div>
+
+            <button type="button" class="flow-node" data-case-step="pensamiento">
+              <span class="flow-node-tag">Pensamiento</span>
+              <strong>Comprende y resuelve</strong>
+              <small>Analiza, relaciona y responde</small>
+            </button>
+
+            <div class="flow-arrow" aria-hidden="true">→</div>
+
+            <button type="button" class="flow-node flow-node-outcome" data-case-step="resultado">
+              <span class="flow-node-tag">Resultado</span>
+              <strong>Aprendizaje significativo</strong>
+              <small>Retroalimenta nueva memoria y confianza</small>
+            </button>
+          </div>
+
+          <div class="flowchart-feedback" id="flowchart-feedback" aria-live="polite">
+            <!-- Actualizado dinámicamente por JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECCIÓN 5: ACTIVIDAD INTERACTIVA (TRIVIA PSICOLÓGICA)
+    ================================================== -->
+    <section id="actividad" class="section section-dark">
+      <div class="container">
+        <div class="section-header section-header-dark reveal">
+          <span class="section-eyebrow">Evaluación interactiva</span>
+          <h2 class="section-title">Desafío mental: ¿Cuánto sabes sobre los procesos psicológicos?</h2>
+          <p class="section-subtitle">
+            Pon a prueba tus conocimientos y descubre cómo intervienen la memoria, la motivación y el pensamiento en situaciones cotidianas.
+          </p>
+        </div>
+
+        <div class="quiz-container reveal" id="quiz-app">
+          <!-- PANTALLA INICIAL -->
+          <div class="quiz-screen" id="quiz-start-screen">
+            <div class="quiz-start-badge">Actividad evaluativa</div>
+            <h3 class="quiz-start-title">Desafío mental: ¿Cuánto sabes sobre los procesos psicológicos?</h3>
+            <p class="quiz-start-desc">
+              Responderás cinco preguntas de selección múltiple con única respuesta. Después de elegir tu alternativa, pulsa <strong>Comprobar respuesta</strong> para recibir retroalimentación inmediata y avanzar en tu puntaje.
+            </p>
+            <div class="quiz-meta-grid">
+              <div class="quiz-meta-item">
+                <span class="quiz-meta-label">Número de preguntas</span>
+                <strong class="quiz-meta-value">5</strong>
+              </div>
+              <div class="quiz-meta-item">
+                <span class="quiz-meta-label">Alternativas por pregunta</span>
+                <strong class="quiz-meta-value">4</strong>
+              </div>
+              <div class="quiz-meta-item">
+                <span class="quiz-meta-label">Evaluación</span>
+                <strong class="quiz-meta-value">Inmediata</strong>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary btn-lg" id="btn-start-quiz">
+              Comenzar desafío
+            </button>
+          </div>
+
+          <!-- PANTALLA DE PREGUNTAS -->
+          <div class="quiz-screen hidden" id="quiz-question-screen">
+            <div class="quiz-topbar">
+              <div class="quiz-progress-meta">
+                <span id="quiz-progress-text" class="quiz-progress-text">Pregunta 1 de 5</span>
+                <span id="quiz-score-badge" class="quiz-score-badge">Puntaje: 0 / 5</span>
+              </div>
+              <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="quiz-progress-track">
+                <div class="progress-bar-fill" id="quiz-progress-fill" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <div class="quiz-question-body">
+              <span class="quiz-topic-tag" id="quiz-topic-tag">Memoria</span>
+              <h3 class="quiz-question-text" id="quiz-question-text"></h3>
+
+              <div class="quiz-options" id="quiz-options" role="radiogroup" aria-labelledby="quiz-question-text">
+                <!-- Opciones renderizadas dinámicamente por JS -->
+              </div>
+
+              <div class="quiz-warning hidden" id="quiz-warning" role="alert">
+                Selecciona una respuesta antes de continuar
+              </div>
+
+              <div class="quiz-feedback hidden" id="quiz-feedback" aria-live="polite">
+                <div class="quiz-feedback-title" id="quiz-feedback-title"></div>
+                <p class="quiz-feedback-detail" id="quiz-feedback-detail"></p>
+              </div>
+
+              <div class="quiz-actions">
+                <button type="button" class="btn btn-primary" id="btn-check-answer">
+                  Comprobar respuesta
+                </button>
+                <button type="button" class="btn btn-secondary hidden" id="btn-next-question">
+                  Siguiente pregunta
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANTALLA FINAL DE RESULTADOS -->
+          <div class="quiz-screen hidden" id="quiz-result-screen">
+            <div class="result-ring" aria-hidden="true">
+              <span id="result-percentage" class="result-percentage">0%</span>
+            </div>
+            <h3 class="result-title">Resultados del desafío</h3>
+            <p class="result-message" id="result-message"></p>
+
+            <div class="result-stats-grid">
+              <div class="result-stat-card">
+                <span class="stat-label">Puntuación obtenida</span>
+                <strong class="stat-value" id="result-score">0 / 5</strong>
+              </div>
+              <div class="result-stat-card">
+                <span class="stat-label">Porcentaje de aciertos</span>
+                <strong class="stat-value" id="result-percent-stat">0%</strong>
+              </div>
+              <div class="result-stat-card stat-correct">
+                <span class="stat-label">Respuestas correctas</span>
+                <strong class="stat-value" id="result-correct">0</strong>
+              </div>
+              <div class="result-stat-card stat-incorrect">
+                <span class="stat-label">Respuestas incorrectas</span>
+                <strong class="stat-value" id="result-incorrect">0</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-lg" id="btn-restart-quiz">
+              Volver a intentar
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECCIÓN 6: REFLEXIÓN PERSONAL
+    ================================================== -->
+    <section id="reflexion" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Formación profesional en psicología</span>
+          <h2 class="section-title">La importancia de comprender los procesos psicológicos</h2>
+          <p class="section-subtitle">
+            Estudiar la memoria, la motivación y el pensamiento durante la formación universitaria en psicología fortalece la capacidad de analizar el comportamiento humano con rigor científico, empatía y criterio profesional.
+          </p>
+        </div>
+
+        <div class="reflection-grid reveal">
+          <div class="reflection-text-card">
+            <h3>Sentido académico de la reflexión</h3>
+            <p>
+              Comprender cómo los procesos psicológicos básicos, activadores y superiores se articulan en la experiencia cotidiana permite al futuro psicólogo de la UNAD interpretar con mayor precisión cómo las personas aprenden, afrontan desafíos, regulan sus metas y toman decisiones en contextos educativos, familiares, comunitarios y organizacionales.
+            </p>
+            <p>
+              En el espacio contiguo puedes incorporar la fotografía o el escaneo de tu <strong>reflexión manuscrita personal</strong>, conservando la autenticidad de tu trabajo académico.
+            </p>
+            <div class="reflection-tips">
+              <span class="tip-label">Recomendación de carga:</span>
+              <span>Usa una imagen nítida en formato JPG, PNG o WebP donde tu reflexión manuscrita sea legible.</span>
+            </div>
+          </div>
+
+          <div class="reflection-upload-card">
+            <div class="upload-header">
+              <h3>Reflexión manuscrita del estudiante</h3>
+              <span class="editable-badge">Contenedor editable</span>
+            </div>
+
+            <div class="reflection-dropzone" id="reflection-dropzone">
+              <div class="upload-placeholder" id="reflection-placeholder">
+                <svg class="upload-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <rect x="6" y="10" width="36" height="28" rx="4" stroke="currentColor" stroke-width="2.5"/>
+                  <circle cx="17" cy="20" r="3" stroke="currentColor" stroke-width="2.5"/>
+                  <path d="M8 34L18 24L25 31L31 25L40 34" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <p class="upload-placeholder-title">Espacio reservado para tu reflexión manuscrita</p>
+                <p class="upload-placeholder-sub">Sube una fotografía o escaneo de tu escrito a mano.</p>
+              </div>
+              <img id="reflection-preview" class="reflection-preview hidden" alt="Fotografía o escaneo de la reflexión manuscrita del estudiante">
+            </div>
+
+            <input type="file" id="reflection-file-input" accept="image/*" class="sr-only">
+            <div class="upload-actions">
+              <button type="button" class="btn btn-primary" id="btn-upload-reflection">
+                Subir fotografía o escaneo
+              </button>
+              <button type="button" class="btn btn-outline-danger hidden" id="btn-remove-reflection">
+                Quitar imagen
+              </button>
+            </div>
+            <p class="status-message" id="reflection-status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECCIÓN 7: VIDEO EDUCATIVO
+    ================================================== -->
+    <section id="video" class="section section-dark">
+      <div class="container">
+        <div class="section-header section-header-dark reveal">
+          <span class="section-eyebrow">Recurso audiovisual propio</span>
+          <h2 class="section-title">Los procesos psicológicos en nuestra vida cotidiana</h2>
+          <p class="section-subtitle">
+            Incorpora aquí el video elaborado por el estudiante. Puedes cargar un archivo de video desde tu dispositivo o vincular una URL compatible (YouTube, Vimeo o enlace directo MP4/WebM).
+          </p>
+        </div>
+
+        <div class="video-workspace reveal">
+          <div class="video-stage" id="video-stage">
+            <div class="video-empty-state" id="video-empty-state">
+              <svg class="video-empty-icon" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+                <rect x="6" y="12" width="44" height="32" rx="6" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M24 21L36 28L24 35V21Z" fill="currentColor"/>
+              </svg>
+              <h3>Espacio disponible para el video del estudiante</h3>
+              <p>Aún no se ha cargado ningún video. Utiliza los controles inferiores para insertar tu archivo o enlace.</p>
+            </div>
+
+            <video id="local-video-player" class="video-player hidden" controls playsinline>
+              Tu navegador no soporta la reproducción de video HTML5.
+            </video>
+
+            <iframe
+              id="embed-video-player"
+              class="video-player video-iframe hidden"
+              title="Video educativo del estudiante sobre procesos psicológicos"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="video-controls-panel">
+            <div class="video-control-group">
+              <label for="video-url-input" class="control-label">Insertar mediante URL de video compatible</label>
+              <div class="url-input-row">
+                <input
+                  type="url"
+                  id="video-url-input"
+                  class="text-input"
+                  placeholder="https://www.youtube.com/watch?v=... o enlace directo .mp4"
+                >
+                <button type="button" class="btn btn-primary" id="btn-load-video-url">
+                  Cargar URL
+                </button>
+              </div>
+            </div>
+
+            <div class="video-divider" aria-hidden="true"><span>o</span></div>
+
+            <div class="video-control-group video-file-group">
+              <input type="file" id="video-file-input" accept="video/mp4,video/webm,video/ogg" class="sr-only">
+              <button type="button" class="btn btn-secondary" id="btn-upload-video-file">
+                Subir archivo de video
+              </button>
+              <button type="button" class="btn btn-outline-light hidden" id="btn-clear-video">
+                Quitar video
+              </button>
+            </div>
+
+            <p class="status-message status-message-dark" id="video-status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECCIÓN 8: CONCLUSIONES
+    ================================================== -->
+    <section id="conclusiones" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Síntesis académica</span>
+          <h2 class="section-title">Conclusiones</h2>
+          <p class="section-subtitle">
+            Ideas clave sobre el papel articulado de la memoria, la motivación y el pensamiento en la conducta humana y el aprendizaje universitario.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid-2 reveal">
+          <article class="conclusion-card">
+            <div class="conclusion-number">01</div>
+            <h3>Importancia de los procesos psicológicos básicos</h3>
+            <p>
+              La memoria constituye una base esencial para el aprendizaje continuo, ya que permite codificar, conservar y recuperar experiencias previas sin las cuales no sería posible construir nuevos conocimientos ni adaptarse al entorno.
+            </p>
+          </article>
+
+          <article class="conclusion-card">
+            <div class="conclusion-number">02</div>
+            <h3>Influencia de la motivación en la conducta</h3>
+            <p>
+              La motivación activa, dirige y sostiene el esfuerzo hacia metas significativas. Tanto los factores intrínsecos como extrínsecos determinan la persistencia del individuo frente a los retos académicos y cotidianos.
+            </p>
+          </article>
+
+          <article class="conclusion-card">
+            <div class="conclusion-number">03</div>
+            <h3>Función del pensamiento en la resolución de problemas</h3>
+            <p>
+              Como proceso psicológico superior, el pensamiento posibilita analizar información, establecer relaciones conceptuales, razonar críticamente y tomar decisiones fundamentadas ante situaciones complejas.
+            </p>
+          </article>
+
+          <article class="conclusion-card">
+            <div class="conclusion-number">04</div>
+            <h3>Interdependencia de los tres procesos en la vida cotidiana</h3>
+            <p>
+              Memoria, motivación y pensamiento operan como un sistema dinámico e interdependiente: recordar da insumos para pensar, la motivación impulsa el análisis sostenido y los logros del pensamiento fortalecen la memoria y la confianza.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECCIÓN 9: REFERENCIAS BIBLIOGRÁFICAS (APA 7)
+    ================================================== -->
+    <section id="referencias" class="section section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Fuentes académicas · Normas APA 7.ª edición</span>
+          <h2 class="section-title">Referencias bibliográficas</h2>
+          <p class="section-subtitle">
+            Espacio editable en formato APA séptima edición para registrar las fuentes bibliográficas reales consultadas en el desarrollo de la actividad del curso.
+          </p>
+        </div>
+
+        <div class="references-workspace reveal">
+          <div class="apa-guide-box">
+            <strong>Guía rápida de formato APA 7.ª edición:</strong>
+            <span>Apellido, N. (Año). <em>Título del libro o recurso</em>. Editorial o institución. URL o DOI (si aplica).</span>
+          </div>
+
+          <ul class="apa-list" id="apa-references-list" aria-label="Lista de referencias bibliográficas en formato APA 7">
+            <!-- Referencias editables renderizadas por JS -->
+          </ul>
+
+          <form class="apa-form" id="apa-form" novalidate>
+            <h3 class="apa-form-title">Agregar nueva referencia bibliográfica</h3>
+            <div class="apa-form-row">
+              <label for="apa-input" class="sr-only">Texto de la referencia en formato APA 7</label>
+              <textarea
+                id="apa-input"
+                class="apa-textarea"
+                rows="3"
+                placeholder="Escribe o pega aquí tu referencia real en formato APA 7.ª edición..."
+              ></textarea>
+            </div>
+            <div class="apa-form-actions">
+              <button type="submit" class="btn btn-primary" id="btn-add-reference">
+                Agregar referencia
+              </button>
+              <button type="button" class="btn btn-outline-secondary" id="btn-reset-references">
+                Restablecer espacios editables
+              </button>
+            </div>
+            <p class="status-message" id="apa-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================================================
+       PIE DE PÁGINA
+  ================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <strong>Integración de los procesos psicológicos en la vida diaria</strong>
+        <p>Universidad Nacional Abierta y a Distancia (UNAD) · Curso: Procesos Psicológicos</p>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#procesos">Procesos</a>
+        <a href="#integracion">Integración</a>
+        <a href="#actividad">Trivia</a>
+        <a href="#referencias">Referencias</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================================================
+       MODAL DE EXPLICACIÓN COMPLETA DE PROCESOS
+  ================================================== -->
+  <div class="modal-backdrop hidden" id="process-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="category-badge" id="modal-category">Categoría</span>
+          <h3 class="modal-title" id="modal-title">Proceso</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="btn-close-modal" aria-label="Cerrar ventana de explicación">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <!-- Contenido dinámico -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="btn-close-modal-footer">
+          Cerrar explicación
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts modulares -->
+  <script defer src="js/data.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/interactions.js"></script>
+  <script defer src="js/quiz.js"></script>
+  <script defer src="js/student-media.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
